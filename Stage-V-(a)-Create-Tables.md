@@ -9,7 +9,7 @@ DROP TABLE INTERACTS;
 DROP TABLE TAKES;
 
 CREATE TABLE SURVEY (
-Title char(30),
+Title text,
 Length varchar(3),
 Topic char(30),
 Date_made TIMESTAMP(),
